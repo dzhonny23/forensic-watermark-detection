@@ -1,0 +1,4 @@
+filename,lsb_confidence,dct_confidence,detected
+base.png,1.0,0.1,True
+sample.png,0.75787353515625,0.1,True
+watermarked.png,0.9991555555555556,0.1,True
